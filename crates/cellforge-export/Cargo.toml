@@ -12,17 +12,17 @@ tracing = { workspace = true }
 base64 = "0.22"
 
 # typst compiler — embedded, no CLI needed
-typst = "0.14"
-typst-pdf = "0.14"
-typst-syntax = "0.14"
-typst-eval = "0.14"
+typst = "0.15"
+typst-pdf = "0.15"
+typst-syntax = "0.15"
+typst-eval = "0.15"
 comemo = "0.5"
 chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
 cellforge-config = { path = "../cellforge-config" }
 dirs = "6"
-typst-svg = "0.14"
+typst-svg = "0.15"
 # @preview package download — ureq uses rustls by default (no OpenSSL), so the
 # release cross-builds for aarch64 don't need a system/cross OpenSSL toolchain.
-ureq = "2"
+ureq = "3"
 flate2 = "1"
 tar = "0.4"

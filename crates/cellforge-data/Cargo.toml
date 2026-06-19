@@ -15,7 +15,7 @@ csv = "1"
 # enough and pulling Arrow in would roughly triple our binary size for no
 # user-visible benefit. `snap`/`brotli`/`zstd` cover the codecs that real
 # files in the wild use.
-parquet = { version = "58", default-features = false, features = ["snap", "brotli", "zstd"] }
+parquet = { version = "59", default-features = false, features = ["snap", "brotli", "zstd"] }
 
 [dev-dependencies]
 tempfile = "3"
