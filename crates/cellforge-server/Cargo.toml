@@ -23,7 +23,7 @@ uuid = { workspace = true }
 
 parking_lot = "0.12"
 axum = { version = "0.8", features = ["ws"] }
-tower-http = { version = "0.6", features = ["cors", "fs", "trace"] }
+tower-http = { version = "0.7", features = ["cors", "fs", "trace"] }
 clap = { version = "4", features = ["derive"] }
 futures = "0.3"
 dirs = "6"
