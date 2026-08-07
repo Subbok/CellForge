@@ -14,8 +14,8 @@ anyhow = { workspace = true }
 tracing = { workspace = true }
 tracing-subscriber = { workspace = true }
 
-wry = "0.55"
-tao = { version = "0.35", features = ["rwh_06"] }
+wry = "0.56"
+tao = { version = "0.36", features = ["rwh_06"] }
 png = "0.18"
 
 [target.'cfg(windows)'.build-dependencies]
